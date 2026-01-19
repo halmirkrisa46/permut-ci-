@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Permutációk Összefoglaló</title>
+    <style>
+        body { background: #000; color: #fff; font-family: -apple-system, sans-serif; padding: 10px; line-height: 1.4; }
+        .section { border-left: 3px solid #30D158; padding-left: 8px; margin-bottom: 20px; }
+        h1 { color: #FF9500; font-size: 20px; text-align: center; border-bottom: 1px solid #333; padding-bottom: 5px; }
+        h2 { color: #5AC8FA; font-size: 17px; margin: 15px 0 5px 0; text-transform: uppercase; }
+        .card { background: #1C1C1E; border-radius: 8px; padding: 10px; margin: 5px 0; font-size: 15px; border: 1px solid #333; }
+        .formula { color: #FF3B30; font-weight: bold; background: #2C2C2E; padding: 4px; border-radius: 4px; display: block; margin: 5px 0; text-align: center; }
+        ul { padding-left: 15px; margin: 5px 0; }
+        li { margin-bottom: 8px; }
+        b { color: #FFCC00; }
+    </style>
+</head>
+<body>
+
+    <h1>Permutációk</h1>
+
+    <div class="section">
+        <h2>1. Véges halmazok</h2>
+        <div class="card">
+            <ul>
+                <li><b>Definíció:</b> Egy A halmaz véges, ha létezik {1,...,n} → A bijekció[cite: 2030].</li>
+                <li><b>Számosság:</b> |A| = n[cite: 2033].</li>
+                <li><b>Végtelen:</b> Ha a halmaz nem véges (pl. N, R)[cite: 2034, 2041].</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>2. A Permutáció fogalma</h2>
+        <div class="card">
+            <ul>
+                <li><b>Definíció:</b> Az A halmazon értelmezett A → A bijekció[cite: 2052].</li>
+                <li><b>Sₙ halmaz:</b> Az {1, ..., n} halmaz összes lehetséges permutációja[cite: 2056].</li>
+                <li><b>Műveletek:</b> Permutációk szorzata és inverze is permutáció[cite: 2061, 2063].</li>
+                <li><b>Tulajdonság:</b> A szorzás asszociatív, de <b>nem kommutatív</b> (στ ≠ τσ)[cite: 2065, 2088].</li>
+            </ul>
+        </div>
+        <div class="card">
+            <b>Mozgatott elemek (M_σ):</b><br>
+            Azon i elemek, ahol iσ ≠ i [cite: 2110-2111]. Ha a halmaz üres, akkor σ = id[cite: 2124].
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>3. Ciklusok és Gráfok</h2>
+        <div class="card">
+            <b>Ciklus:</b><br>
+            Olyan permutáció, amely az elemeket egy kör mentén mozgatja: a₁→a₂→...→aₖ→a₁ [cite: 2134-2136].
+            <span class="formula">σ = (a₁ a₂ ... aₖ)</span>
+        </div>
+        <div class="card">
+            <b>Idegen ciklusok:</b><br>
+            Ha a mozgatott elemeik halmaza diszjunkt[cite: 2177]. 
+            <b>Fontos:</b> Az idegen ciklusok felcserélhetőek[cite: 2206].
+        </div>
+        <div class="card">
+            <b>Tétel:</b> Minden permutáció felbontható idegen ciklusok szorzatára[cite: 2208].
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>4. Hatványozás és Transzpozíció</h2>
+        <div class="card">
+            <b>Hatvány (σᵏ):</b><br>
+            n-tényezős szorzat[cite: 2234].
+            <ul>
+                <li>k hosszúságú ciklusnál: <b>γᵏ = id</b>[cite: 2240].</li>
+                <li>Idegen ciklusoknál a hatványozás tagonként végezhető[cite: 2241].</li>
+            </ul>
+        </div>
+        <div class="card">
+            <b>Transzpozíció:</b><br>
+            Kettő hosszú ciklus (két elem cseréje)[cite: 2282].
+        </div>
+        <div class="card">
+            <b>Tétel:</b> Minden permutáció felbontható (nem feltétlenül idegen) transzpozíciók szorzatára[cite: 2316].
+        </div>
+    </div>
+
+    <p style="text-align:center; font-size:10px; color:#666;">Forrás: ILA3 - Permutációk (Hartung Ferenc, 2025)</p>
+    <div style="height: 50px;"></div>
+
+</body>
+</html>
